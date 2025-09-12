@@ -140,7 +140,6 @@ export default {
           uvIndex: 0,
         };
 
-        // Update location
         location.value = `${currentData.name}${
           currentData.sys?.country ? ", " + currentData.sys.country : ""
         }`;

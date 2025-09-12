@@ -1,6 +1,5 @@
 <template>
   <div class="solar-energy">
-    <h3>Solar Panel Status</h3>
     <div class="solar-stats">
       <div class="stat-card">
         <div class="stat-value">
